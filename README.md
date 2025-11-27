@@ -3,7 +3,7 @@
 A comprehensive portfolio showcasing strategic analysis, competitive intelligence, and risk mitigation methodologies developed during the R&D internship.
 
 ![Documentation](https://img.shields.io/badge/Documentation-Markdown-orange)
-![Reports](https://imgles.io/badge/Analysis-Data%20Driven-blue)
+![Reports](https://img.shields.io/badge/Analysis-Data%20Driven-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ---
