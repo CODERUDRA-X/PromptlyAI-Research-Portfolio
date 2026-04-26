@@ -35,9 +35,24 @@ A comprehensive portfolio showcasing strategic analysis, competitive intelligenc
 #### 📈 Project: Cost Moat Analysis
 * **Key Finding & Outcome:** Confirmed Promptly's **6x Cost Moat Advantage** over global rivals (Magai, Poe AI).
 * **Strategic Impact:** **Pricing Strategy:** Provided visual proof (Pie Chart) to validate the **₹249 entry point** as the strongest defense.
+ 
+<div align="center">
+  
+![Dashboard Preview](https://github.com/CODERUDRA-X/PromptlyAI-Research-Portfolio/blob/main/assets/Screenshot%202025-11-05%20174246.png?raw=true)
+
+</div>
+
+---
+
 
 #### 📈 Project: Funding Heatmap
 * **Key Finding & Outcome:** Created a system to track **₹8 Cr+ Gen-AI funding** to identify high-growth sectors.
 * **Strategic Impact:** **Investment Focus:** Aligned R&D priorities with high-potential verticals like **Fintech** and **Coding/Dev**.
+
+<div align="center">
+
+![Dashboard Preview](https://github.com/CODERUDRA-X/PromptlyAI-Research-Portfolio/blob/main/assets/Screenshot%202025-11-05%20174329.png?raw=true)
+
+</div>
 
 ***
