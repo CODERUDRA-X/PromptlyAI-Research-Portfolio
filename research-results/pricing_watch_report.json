@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2026-11-30T20:03:08Z",
+  "source_count": 3,
+  "baseline_created": 2,
+  "unchanged": 0,
+  "page_content_changed_review_required": 0,
+  "errors_or_skips": 1,
+  "results": [
+    {
+      "source_id": "openai_api_pricing",
+      "name": "OpenAI API pricing",
+      "status": "baseline_created",
+      "checked_at": "2026-11-30T20:03:08Z",
+      "title": "Pricing | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "source_id": "openrouter_pricing",
+      "name": "OpenRouter pricing",
+      "status": "baseline_created",
+      "checked_at": "2026-11-30T20:03:08Z",
+      "title": "Pricing | OpenRouter",
+      "url": "https://openrouter.ai/pricing"
+    },
+    {
+      "source_id": "poe_subscription_plans",
+      "status": "skipped_robots_or_policy",
+      "reason": "robots.txt disallows this URL for this user agent"
+    }
+  ],
+  "change_events": [],
+  "caveat": "This workflow monitors page-content changes only. It does not extract or validate prices, run in real time, or imply vendor terms allow every use; review each site policy and every change signal."
+}

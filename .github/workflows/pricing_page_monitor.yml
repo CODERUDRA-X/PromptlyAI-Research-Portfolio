@@ -1,0 +1,59 @@
+name: Weekly public pricing-page change monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 7 * * 1" # Mondays at 07:30 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Restore dedicated monitoring branch, if present
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        shell: bash
+        run: |
+          git fetch origin price-watch-history || true
+          if git show-ref --verify --quiet refs/remotes/origin/price-watch-history; then
+            git switch --create price-watch-history --track origin/price-watch-history
+            git checkout "origin/${DEFAULT_BRANCH}" -- \
+              src/promptly_research/pricing_page_monitor.py \
+              scripts/run_pricing_watch.py \
+              data/pricing_sources.json \
+              .github/workflows/pricing_page_monitor.yml
+          else
+            git switch --create price-watch-history
+          fi
+
+      - name: Run robots-aware page-change monitor
+        run: python scripts/run_pricing_watch.py
+
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: pricing-page-audit-${{ github.run_number }}
+          path: research-results/pricing_watch_report.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Persist hashes and change log on monitoring branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pricing_snapshots/latest.json data/pricing_snapshots/changes.jsonl research-results/pricing_watch_report.json
+          if git diff --cached --quiet; then
+            echo "No monitor state changes to commit."
+          else
+            git commit -m "chore: update public pricing-page audit"
+            git push origin HEAD:refs/heads/price-watch-history
+          fi

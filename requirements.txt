@@ -1,0 +1,3 @@
+# Install base package with: pip install -e .
+# Development: pip install -e ".[dev]"
+# Optional dashboard: pip install -e ".[dashboard]"

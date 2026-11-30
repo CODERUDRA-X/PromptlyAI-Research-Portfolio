@@ -1,14 +1,46 @@
-# Python cache files
+# Python environments
+.venv/
+venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# Large data files and models (Use Git LFS for these if needed)
-*.pt
-*.pth
-*.h5
-*.onnx
+# Python packaging
+*.egg-info/
+.eggs/
+build/
+dist/
 
-# Data and report drafts
-*.csv
-*.xlsx
-*.bak
+# Test coverage
+.coverage
+.coverage.*
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local integration helper files
+.gitignore.additions.txt
+MERGE-INTO-EXISTING-REPO.md
+README-RESEARCH-TOOLKIT-DRAFT.md
+
+# Approved public research fixtures
+!data/market_observations_demo.csv
+!data/market_observations_template.csv
+!data/verified_funding_rounds.csv
+!research-results/demo_fixture_results.csv
+!research-results/public_funding_sample_rounds.csv

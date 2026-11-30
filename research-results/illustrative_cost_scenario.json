@@ -1,0 +1,24 @@
+{
+  "scenario_name": "illustrative-routing-and-cache-sensitivity",
+  "evidence_type": "illustrative_assumptions",
+  "requests": 1000,
+  "average_input_tokens": 600.0,
+  "average_output_tokens": 250.0,
+  "easy_request_share": 0.8,
+  "cache_hit_rate": 0.2,
+  "baseline_premium_only_usd": 4.0,
+  "routed_economy_spend_usd": 0.1536,
+  "routed_premium_spend_usd": 0.64,
+  "routed_total_usd": 0.7936,
+  "estimated_savings_usd": 3.2064,
+  "estimated_savings_pct": 80.16,
+  "baseline_to_routed_cost_multiple": 5.0403,
+  "assumptions": [
+    "ALL listed token prices are invented scenario inputs, not current vendor prices.",
+    "The baseline sends all requests to the premium tier and does not cache.",
+    "The routed strategy serves cache hits without model inference; remaining easy requests use economy and hard requests use premium.",
+    "Input/output token counts are averages and exclude tool calls, retries, context growth, and infrastructure overhead.",
+    "The scenario has not been compared against real invoice or provider usage data."
+  ],
+  "caveat": "Scenario arithmetic only. Result changes with actual rate cards, cacheability, retries, context length, quality fallbacks, and traffic mix."
+}

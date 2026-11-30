@@ -1,0 +1,69 @@
+{
+  "generated_at_utc": "2026-11-30T20:03:01Z",
+  "round_count": 2,
+  "reported_amount_usd_m_sample_total": 304.0,
+  "amount_inr_crore_approx_sample_total": 2878.8374,
+  "verticals": {
+    "Foundation models and sovereign AI": {
+      "round_count": 1,
+      "reported_amount_usd_m": 234.0,
+      "amount_inr_crore_approx": 2215.9472
+    },
+    "AI-assisted app creation and coding": {
+      "round_count": 1,
+      "reported_amount_usd_m": 70.0,
+      "amount_inr_crore_approx": 662.8902
+    }
+  },
+  "rounds": [
+    {
+      "company": "Sarvam AI",
+      "announced_on": "2026-06-15",
+      "round_type": "Series B first close",
+      "reported_amount_m": "234",
+      "reported_currency": "USD",
+      "amount_note": "Company announced $234M first close toward a $300M Series B; use first-close amount only",
+      "vertical": "Foundation models and sovereign AI",
+      "geography": "India",
+      "source_url": "https://www.sarvam.ai/announcing-series-b",
+      "source_type": "primary_company_announcement",
+      "source_accessed_on": "2026-10-23",
+      "fx_usd_inr": "94.6986",
+      "fx_rate_date": "2026-10-22",
+      "fx_source_url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives",
+      "evidence_status": "publicly_reported",
+      "announced_year": 2026,
+      "reported_amount_usd_m": 234.0,
+      "usd_inr_rate": 94.6986,
+      "amount_inr_crore_approx": 2215.9472,
+      "source_accessed_date": "2026-10-23"
+    },
+    {
+      "company": "Emergent",
+      "announced_on": "2026-01-20",
+      "round_type": "Series B",
+      "reported_amount_m": "70",
+      "reported_currency": "USD",
+      "amount_note": "Reuters reported a $70M Series B; prior round is not added to this row",
+      "vertical": "AI-assisted app creation and coding",
+      "geography": "India-linked",
+      "source_url": "https://www.reuters.com/world/india/indian-ai-startup-emergent-raises-70-million-round-led-by-softbank-2026-01-20/",
+      "source_type": "reputable_secondary_reporting",
+      "source_accessed_on": "2026-10-23",
+      "fx_usd_inr": "94.6986",
+      "fx_rate_date": "2026-10-22",
+      "fx_source_url": "https://www.msei.in/markets/Currency/Historical-Data/RBIReferenceRateArchives",
+      "evidence_status": "publicly_reported",
+      "announced_year": 2026,
+      "reported_amount_usd_m": 70.0,
+      "usd_inr_rate": 94.6986,
+      "amount_inr_crore_approx": 662.8902,
+      "source_accessed_date": "2026-10-23"
+    }
+  ],
+  "problems": [],
+  "valid": true,
+  "methodology": "Sum of reported amounts for the selected distinct disclosed rounds in this sample only; not a market-wide total.",
+  "fx_caveat": "INR equivalents use the same stated USD/INR reference rate dated 2026-10-22 for comparability, not transaction-date conversion or bank settlement rates.",
+  "deduplication_caveat": "A round is counted once by company + announcement date + round type. Do not add prior funding totals to a round amount."
+}
