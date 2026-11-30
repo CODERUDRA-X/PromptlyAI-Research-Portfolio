@@ -1,0 +1,23 @@
+name: portfolio-ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: pip install -e ".[dev]"
+      - run: pytest
+      - run: python scripts/run_evaluation.py --benchmark benchmarks/synthetic_benchmark.jsonl --outputs benchmarks/fixtures/deterministic_demo_outputs.jsonl --csv research-results/demo_fixture_results.csv --summary research-results/demo_fixture_summary.json
+      - run: python scripts/run_cost_simulation.py --config config/rate_card.example.json --output research-results/illustrative_cost_scenario.json
+      - run: python scripts/audit_market_data.py --input data/market_observations_demo.csv --output research-results/demo_market_audit.json
+      - run: python scripts/run_funding_analysis.py

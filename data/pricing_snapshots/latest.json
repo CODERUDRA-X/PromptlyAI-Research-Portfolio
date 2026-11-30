@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-11-30T20:03:08Z",
+  "sources": {
+    "openai_api_pricing": {
+      "name": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "checked_at": "2026-11-30T20:03:08Z",
+      "content_sha256": "64b66c5d0c7b1c93e2eda7a568823269fe9dba9897c8c68f5ea29c0a96ebe3b4",
+      "title": "Pricing | OpenAI API",
+      "last_status": "baseline_created",
+      "http_status": 200,
+      "visible_text_character_count": 21053,
+      "robots_note": "robots.txt permits fetch"
+    },
+    "openrouter_pricing": {
+      "name": "OpenRouter pricing",
+      "url": "https://openrouter.ai/pricing",
+      "checked_at": "2026-11-30T20:03:08Z",
+      "content_sha256": "4f3d58a68dea4d8668d3aaf472d71e955462e56aa822dfffb7e71c9ebd72510f",
+      "title": "Pricing | OpenRouter",
+      "last_status": "baseline_created",
+      "http_status": 200,
+      "visible_text_character_count": 10786,
+      "robots_note": "robots.txt permits fetch"
+    }
+  },
+  "caveat": "Hashes normalized visible text only. Page content changes can be unrelated to price; humans must verify each signal."
+}

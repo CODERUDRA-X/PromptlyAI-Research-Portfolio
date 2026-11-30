@@ -1,0 +1,6 @@
+observed_at,vendor,metric_type,value,currency,unit,source_url,evidence_type,notes
+2026-10-20,DemoVendor Alpha,subscription_monthly,19,USD,per_user_month,https://example.invalid/demo-alpha-pricing,synthetic_demo,FICTIONAL ROW FOR UI/PIPELINE TESTING ONLY
+2026-10-22,DemoVendor Alpha,subscription_monthly,21,USD,per_user_month,https://example.invalid/demo-alpha-pricing,synthetic_demo,FICTIONAL ROW FOR UI/PIPELINE TESTING ONLY
+2026-10-19,DemoVendor Beta,input_token_price,0.7,USD,per_million_tokens,https://example.invalid/demo-beta-api-pricing,synthetic_demo,FICTIONAL ROW FOR UI/PIPELINE TESTING ONLY
+2026-10-22,DemoVendor Beta,input_token_price,0.6,USD,per_million_tokens,https://example.invalid/demo-beta-api-pricing,synthetic_demo,FICTIONAL ROW FOR UI/PIPELINE TESTING ONLY
+2026-10-21,Demo Funding Round A,funding,80000000,INR,total_reported_round,https://example.invalid/demo-funding,synthetic_demo,FICTIONAL ROW; DOES NOT SUPPORT ANY REAL FUNDING CLAIM

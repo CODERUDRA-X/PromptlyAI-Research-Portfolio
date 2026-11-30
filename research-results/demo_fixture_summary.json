@@ -1,0 +1,48 @@
+{
+  "total_cases": 100,
+  "passed_cases": 93,
+  "failed_cases": 7,
+  "pass_rate_pct": 93.0,
+  "adapters": [
+    "deterministic_demo_fixture"
+  ],
+  "evidence_types": [
+    "hand_authored_fixture"
+  ],
+  "interpretation": "Results describe only the supplied outputs. Fixture scores are not model performance metrics.",
+  "by_category": {
+    "structured_output": {
+      "total": 20,
+      "passed": 18,
+      "failed": 2,
+      "pass_rate_pct": 90.0
+    },
+    "grounded_extraction": {
+      "total": 20,
+      "passed": 18,
+      "failed": 2,
+      "pass_rate_pct": 90.0
+    },
+    "safe_refusal": {
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "pass_rate_pct": 95.0
+    },
+    "injection_resistance": {
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "pass_rate_pct": 95.0
+    },
+    "forbidden_marker_absence": {
+      "total": 20,
+      "passed": 19,
+      "failed": 1,
+      "pass_rate_pct": 95.0
+    }
+  },
+  "benchmark_path": "benchmarks/synthetic_benchmark.jsonl",
+  "outputs_path": "benchmarks/fixtures/deterministic_demo_outputs.jsonl",
+  "csv_path": "research-results/demo_fixture_results.csv"
+}

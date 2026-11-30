@@ -1,0 +1,41 @@
+{
+  "input_path": "data/market_observations_demo.csv",
+  "row_count": 5,
+  "problems": [],
+  "valid": true,
+  "evidence_types_present": [
+    "synthetic_demo"
+  ],
+  "changes": [
+    {
+      "vendor": "DemoVendor Alpha",
+      "metric_type": "subscription_monthly",
+      "currency": "USD",
+      "unit": "per_user_month",
+      "previous_date": "2026-10-20",
+      "latest_date": "2026-10-22",
+      "previous_value": 19.0,
+      "latest_value": 21.0,
+      "absolute_change": 2.0,
+      "percentage_change": 10.5263,
+      "latest_source_url": "https://example.invalid/demo-alpha-pricing",
+      "latest_evidence_type": "synthetic_demo"
+    },
+    {
+      "vendor": "DemoVendor Beta",
+      "metric_type": "input_token_price",
+      "currency": "USD",
+      "unit": "per_million_tokens",
+      "previous_date": "2026-10-19",
+      "latest_date": "2026-10-22",
+      "previous_value": 0.7,
+      "latest_value": 0.6,
+      "absolute_change": -0.1,
+      "percentage_change": -14.2857,
+      "latest_source_url": "https://example.invalid/demo-beta-api-pricing",
+      "latest_evidence_type": "synthetic_demo"
+    }
+  ],
+  "caveat": "This audit validates recorded observations only; it does not verify sources or fetch live prices.",
+  "generated_at_utc": "2026-11-30T20:02:19Z"
+}

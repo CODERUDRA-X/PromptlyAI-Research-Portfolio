@@ -1,0 +1,23 @@
+[
+  {
+    "id": "openai_api_pricing",
+    "name": "OpenAI API pricing",
+    "url": "https://developers.openai.com/api/docs/pricing",
+    "allowed_host": "developers.openai.com",
+    "purpose": "Public pricing-page change signal; content changes require human review"
+  },
+  {
+    "id": "openrouter_pricing",
+    "name": "OpenRouter pricing",
+    "url": "https://openrouter.ai/pricing",
+    "allowed_host": "openrouter.ai",
+    "purpose": "Public pricing-page change signal; content changes require human review"
+  },
+  {
+    "id": "poe_subscription_plans",
+    "name": "Poe subscription plans",
+    "url": "https://poe.com/subscription_plans",
+    "allowed_host": "poe.com",
+    "purpose": "Public subscription-page change signal; content changes require human review"
+  }
+]
