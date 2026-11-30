@@ -103,6 +103,26 @@ The following dashboards document earlier strategic R&D work. They are historica
 
 ---
 
+
+### Historical Research Dashboard Previews
+
+The following dashboards document earlier strategic R&D work. They are historical artifacts and are separate from the independently developed research workbench.
+
+#### Comparative Pricing & Cost Moat Analysis
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-05%20174246.png" width="95%" alt="Historical Cost Moat Analysis Dashboard"/>
+</div>
+
+#### AI Funding Intelligence & Sector Heatmap
+
+<div align="center">
+  <img src="./assets/Screenshot%202025-11-05%20174329.png" width="95%" alt="Historical AI Funding Heatmap"/>
+</div>
+
+---
+
+
 ## Research roadmap
 
 - Add real provider adapters and repeatable model experiments.
