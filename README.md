@@ -84,23 +84,6 @@ The earlier portfolio describes testing-protocol design, risk analysis, comparat
 
 The earlier references to a 30-tool protocol, a 6x cost advantage, avoided legal exposure and funding coverage should not be treated as verified outcomes without the underlying contemporaneous evidence and permission to disclose it. Historical reports and assets are retained, subject to publication rights and confidentiality review.
 
-
-### Historical Research Dashboard Previews
-
-The following dashboards document earlier strategic R&D work. They are historical artifacts and are separate from the independently developed research workbench.
-
-#### Comparative Pricing & Cost Moat Analysis
-
-<div align="center">
-  <img src="./assets/Screenshot%202025-11-05%20174246.png" width="95%" alt="Historical Cost Moat Analysis Dashboard"/>
-</div>
-
-#### AI Funding Intelligence & Sector Heatmap
-
-<div align="center">
-  <img src="./assets/Screenshot%202025-11-05%20174329.png" width="95%" alt="Historical AI Funding Heatmap"/>
-</div>
-
 ---
 
 
