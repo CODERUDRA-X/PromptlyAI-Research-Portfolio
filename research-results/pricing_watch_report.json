@@ -1,24 +1,24 @@
 {
-  "generated_at_utc": "2026-11-30T20:03:08Z",
+  "generated_at_utc": "2026-12-07T20:55:58Z",
   "source_count": 3,
-  "baseline_created": 2,
+  "baseline_created": 0,
   "unchanged": 0,
-  "page_content_changed_review_required": 0,
+  "page_content_changed_review_required": 2,
   "errors_or_skips": 1,
   "results": [
     {
       "source_id": "openai_api_pricing",
       "name": "OpenAI API pricing",
-      "status": "baseline_created",
-      "checked_at": "2026-11-30T20:03:08Z",
+      "status": "page_content_changed_review_required",
+      "checked_at": "2026-12-07T20:55:58Z",
       "title": "Pricing | OpenAI API",
       "url": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "source_id": "openrouter_pricing",
       "name": "OpenRouter pricing",
-      "status": "baseline_created",
-      "checked_at": "2026-11-30T20:03:08Z",
+      "status": "page_content_changed_review_required",
+      "checked_at": "2026-12-07T20:55:58Z",
       "title": "Pricing | OpenRouter",
       "url": "https://openrouter.ai/pricing"
     },
@@ -28,6 +28,29 @@
       "reason": "robots.txt disallows this URL for this user agent"
     }
   ],
-  "change_events": [],
+  "change_events": [
+    {
+      "checked_at": "2026-12-07T20:55:58Z",
+      "source_id": "openai_api_pricing",
+      "name": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "previous_sha256": "64b66c5d0c7b1c93e2eda7a568823269fe9dba9897c8c68f5ea29c0a96ebe3b4",
+      "current_sha256": "5e3f52cb1ec18b85d74f62548f0cb634d76392083e9c89b64be7b6d0190e2dab",
+      "event_type": "page_content_changed_review_required",
+      "manual_review_required": true,
+      "interpretation": "Page text changed; this is not proof that a price changed."
+    },
+    {
+      "checked_at": "2026-12-07T20:55:58Z",
+      "source_id": "openrouter_pricing",
+      "name": "OpenRouter pricing",
+      "url": "https://openrouter.ai/pricing",
+      "previous_sha256": "4f3d58a68dea4d8668d3aaf472d71e955462e56aa822dfffb7e71c9ebd72510f",
+      "current_sha256": "14c4fd79f34669c77ce9e754931aa00f50fc9a76598939e04947592d1a35cc0c",
+      "event_type": "page_content_changed_review_required",
+      "manual_review_required": true,
+      "interpretation": "Page text changed; this is not proof that a price changed."
+    }
+  ],
   "caveat": "This workflow monitors page-content changes only. It does not extract or validate prices, run in real time, or imply vendor terms allow every use; review each site policy and every change signal."
 }
