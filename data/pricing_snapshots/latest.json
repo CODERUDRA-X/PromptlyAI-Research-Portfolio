@@ -1,22 +1,22 @@
 {
-  "generated_at_utc": "2026-12-07T20:55:58Z",
+  "generated_at_utc": "2026-12-15T03:56:39Z",
   "sources": {
     "openai_api_pricing": {
       "name": "OpenAI API pricing",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "checked_at": "2026-12-07T20:55:58Z",
-      "content_sha256": "5e3f52cb1ec18b85d74f62548f0cb634d76392083e9c89b64be7b6d0190e2dab",
+      "checked_at": "2026-12-15T03:56:39Z",
+      "content_sha256": "26cf742d6627f9c15f6bbaf88c963ca239b76730461b4dad09bb963fb5696e99",
       "title": "Pricing | OpenAI API",
       "last_status": "page_content_changed_review_required",
       "http_status": 200,
-      "visible_text_character_count": 21199,
+      "visible_text_character_count": 21539,
       "robots_note": "robots.txt permits fetch"
     },
     "openrouter_pricing": {
       "name": "OpenRouter pricing",
       "url": "https://openrouter.ai/pricing",
-      "checked_at": "2026-12-07T20:55:58Z",
-      "content_sha256": "14c4fd79f34669c77ce9e754931aa00f50fc9a76598939e04947592d1a35cc0c",
+      "checked_at": "2026-12-15T03:56:39Z",
+      "content_sha256": "74ea2dfbb34ddda514b3aa3ea13510060f9b415ebad4272a89f9af6ab44fb828",
       "title": "Pricing | OpenRouter",
       "last_status": "page_content_changed_review_required",
       "http_status": 200,
